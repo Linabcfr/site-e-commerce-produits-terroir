@@ -1,0 +1,939 @@
+/* CSS amélioré pour un site e-commerce de produits du terroir de Kabylie */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #4a4a4a;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(100deg, #ffffff, #ffffff);
+    padding: 2px 20px; /* Réduction de l'espace intérieur */
+    height: 120px; /* Définir une hauteur fixe plus petite */
+    font-size: 14px; /* Réduire la taille du texte */
+    color: black; /* Meilleure lisibilité du texte */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Ombre plus subtile */
+}
+
+.logo img {
+    display: block;
+    width: 100%; /* Augmente la largeur pour prendre toute la taille du conteneur */
+    max-width: 200px; /* Limite la largeur maximale */
+    height: auto; /* Assure que la hauteur s’adapte à la largeur */
+    object-fit: contain; /* Évite la déformation de l’image */
+}
+
+/* Icônes Authentification & Panier */
+.auth-panier {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.auth-panier a img {
+    width: 30px;
+}
+
+/* Barre de recherche */
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-bar input {
+    padding: 10px;
+    width: 180px;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 2px solid #4a4a4a;
+    background: transparent;
+    outline: none;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-bar button img {
+    width: 20px;
+}
+
+/* Placement correct des icônes et de la barre de recherche */
+.icons-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+/* Conteneur principal */
+.pagebuilder-slide-wrapper {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background-image: url("Page Acc image.png");
+    background-position: center;
+    position: relative;
+}
+
+/* Image mobile */
+@media (max-width: 700px) {
+    .pagebuilder-slide-wrapper {
+        background-image: url("Page Acc image.png");
+        background-size: contain
+    }
+}
+
+/* Overlay */
+.pagebuilder-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%
+    /* background: rgba(126, 98, 68, 0.4); Fond semi-transparent */ 
+}
+
+/* Contenu */
+.pagebuilder-collage-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+/* Barre de navigation */
+.megamenu {
+    background:#fff;
+    padding: 10px 20px;
+}
+
+.megamenu__nav-items {
+    display: flex; /* Affichage en ligne */
+    flex-wrap: wrap; /* Permet le passage sur plusieurs lignes si nécessaire */
+    justify-content: flex-start; /* Alignement à gauche */
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.megamenu__nav-item {
+    padding: 5px 0;
+}
+
+.megamenu__nav-link {
+    color: rgb(2, 2, 2);
+    text-decoration: underline; /* Ajoute une underline à chaque item */
+    font-family: 'Avenir-Medium','Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-style: normal;
+    font-weight: 400; /* Ajustement du poids du texte */
+    line-height: 1.3; /* Réduction de l'espace entre les lignes */
+    font-size: 1rem; /* Texte plus petit */
+    padding: 5px 10px; /* Ajustement du padding */
+    transition: background 0.3s, color 0.3s;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+
+.megamenu__nav-link:hover {
+    background: #c4a77d;
+    color: #fff;
+    border-radius: 5px;
+}
+
+
+/* Section À Propos */
+.about-section {
+    width: 100%;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #f7e2c2, #d4a373);
+    text-align: center;
+}
+
+/* Conteneur principal */
+.about-container {
+    display: flex;
+    gap: 30px;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Conteneurs individuels */
+.about-text, .about-values, .about-images {
+    flex: 1;
+    max-width: 350px;
+}
+
+/* Texte */
+.about-text h3, .about-values h3 {
+    font-size: 22px;
+    color: #72522b;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Liste des valeurs */
+.about-values ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-values li {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* Images */
+.about-images {
+    display: flex;
+    gap: 15px;
+}
+
+.about-images img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+/* Effet hover */
+.about-images img:hover {
+    transform: scale(1.1);
+}
+
+/* Section des produits phares */
+.featured-products {
+    max-width: 900px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+/* Conteneur des produits */
+.products-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Style des produits */
+.product {
+    width: 250px;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Images des produits */
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Prix des produits */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d4a373;
+    margin: 10px 0;
+}
+
+
+/*section best seler*/
+/* Section des produits dérivés */
+.kabylie-derives {
+    width: 100%;
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #f7e2c2, #d4a373);
+    text-align: center;
+}
+
+.kabylie-derives h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #331a02;
+    margin-bottom: 30px;
+}
+
+/* Conteneur des produits */
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Produits */
+.product {
+    width: 280px;
+    padding: 15px;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Images des produits */
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Description du produit */
+.description {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Prix */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d35400;
+    margin: 10px 0;
+}
+
+/* Bouton Ajouter au Panier */
+.add-to-cart {
+    background: linear-gradient(135deg, #9b6a30, #c4a77d);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.add-to-cart:hover {
+    background: linear-gradient(135deg, #c4a77d, #9b6a30);
+    transform: scale(1.05);
+}
+
+/* Conteneur du footer */
+.footer-panel-container {
+    background: #2d2d2d;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Section newsletter */
+.footer-newsletter {
+    max-width: 500px;
+    margin: auto;
+    color: white;
+}
+
+/* Titre */
+.footer-newsletter h5 {
+    font-size: 22px;
+    color: #f7e2c2;
+    margin-bottom: 15px;
+}
+
+/* Texte */
+.footer-newsletter p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Champ de formulaire */
+.newsletter-form input[type="email"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c4a77d;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Bouton d'inscription */
+.subscribe-btn {
+    background: linear-gradient(135deg, #9b6a30, #c4a77d);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.subscribe-btn:hover {
+    background: #c4a77d;
+    transform: scale(1.05);
+}
+
+/* Checkbox */
+.policy-check {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.policy-check a {
+    color: #c4a77d;
+    text-decoration: none;
+}
+
+.policy-check a:hover {
+    text-decoration: underline;
+}
+/* Conteneur principal du footer */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2d2d2d;
+    padding: 30px;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Section Infos */
+.footer-info h6 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-info address {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Section Social */
+.footer-social {
+    text-align: center;
+    box-sizing: border-box
+}
+
+.footer-social h6 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Icônes sociales */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+/* Effet hover */
+.social-link img:hover {
+    transform: scale(1.1);
+}
+
+/*alignement sur toute la largeur*/
+/* Appliquer une largeur uniforme à tous les éléments principaux */
+/* Styles de base */
+
+
+/* Conteneur du formulaire */
+.form-container {
+    width: 100%;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-container input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-container button:hover {
+    background-color: #0056b3;
+}
+
+
+
+/*chatbot*/
+/* Styles du chatbot compact */
+  .chatbot-container {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+  }
+
+  .chatbot-toggle {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+  }
+
+  .chatbot-toggle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(99, 102, 241, 0.4);
+  }
+
+  .chatbot-window {
+    position: absolute;
+    bottom: calc(100% + 1rem);
+    right: 0;
+    width: 350px;
+    max-height: 500px;
+    background: white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: none;
+    flex-direction: column;
+    border: 1px solid rgba(99, 102, 241, 0.2);
+  }
+
+  .chatbot-window.active {
+    display: flex;
+  }
+
+  .chatbot-header {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .chatbot-header h3 {
+    margin: 0;
+    font-size: 1rem;
+  }
+
+  .chatbot-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  .chatbot-messages {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    max-height: 300px;
+    background: #f9f9f9;
+  }
+
+  .bot-message, .user-message {
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    margin-bottom: 0.75rem;
+    max-width: 80%;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+  .bot-message {
+    background: white;
+    border: 1px solid #eee;
+    margin-right: auto;
+  }
+
+  .user-message {
+    background: #6366f1;
+    color: white;
+    margin-left: auto;
+  }
+
+  .chatbot-input-container {
+    display: flex;
+    padding: 0.75rem;
+    border-top: 1px solid #eee;
+    background: white;
+  }
+
+  #chatbot-input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 2rem;
+    outline: none;
+    font-size: 0.9rem;
+  }
+
+  #chatbot-input:focus {
+    border-color: #6366f1;
+  }
+
+  #send-message {
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    padding: 0 1rem;
+    margin-left: 0.5rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  #send-message:hover {
+    background: #4f46e5;
+  }
+
+  @media (max-width: 768px) {
+    .chatbot-container {
+      bottom: 1rem;
+      right: 1rem;
+    }
+    
+    .chatbot-window {
+      width: 300px;
+      max-height: 60vh;
+    }
+  }
+/* Styles pour la boîte modale */
+.modal {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenu de la boîte modale */
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Bouton de fermeture */
+.close-btn {
+    background: #d4a373;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.close-btn:hover {
+    background: #9b6a30;
+}
+/*style page d'inscription*/
+.inscription-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.form-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #5a3d1c;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d4a373;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Bouton stylé */
+button {
+    background: linear-gradient(135deg, #9b6a30, #c4a77d);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #c4a77d;
+    transform: scale(1.05);
+}
+/*boite modale connexion*/
+/* Boîte modale */
+/* Boîte modale */
+.login-modal {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenu de la boîte modale */
+.login-modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Bouton de fermeture */
+.login-close-btn {
+    background: #d4a373;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-close-btn:hover {
+    background: #9b6a30;
+}
+/*** boite modale contact***/
+/* Boîte modale pour les messages */
+.modal-message {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenu de la boîte modale */
+.modal-message-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 350px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Animation d'apparition */
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* Bouton de fermeture */
+.message-close-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.message-close-btn:hover {
+    background: #218838;
+}
+
+
+/***style recherche**/
+/**boite modale**/
+/* Boîte modale pour les résultats de recherche */
+/* Boîte modale pour les résultats de recherche */
+.search-modal {
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenu de la boîte modale */
+.search-modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 80%;
+    max-width: 700px;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Grille des produits */
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Carte produit */
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 180px;
+}
+
+
+
+
+.product-card h3 {
+    color: #5a3d1c;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.add-to-cart {
+    background: #d4a373;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.add-to-cart:hover {
+    background: #9b6a30;
+}
+
+/* Bouton de fermeture */
+.search-close-btn {
+    background: #d9534f;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.search-close-btn:hover {
+    background: #c9302c;
+}
+/**style bouton remove**/
+
+
+

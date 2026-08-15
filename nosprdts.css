@@ -1,0 +1,125 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #4a4a4a;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(100deg, #ffffff, #ffffff);
+    padding: 2px 20px; /* Réduction de l'espace intérieur */
+    height: 120px; /* Définir une hauteur fixe plus petite */
+    font-size: 14px; /* Réduire la taille du texte */
+    color: black; /* Meilleure lisibilité du texte */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Ombre plus subtile */
+}
+
+.logo img {
+    display: block;
+    width: 100%; /* Augmente la largeur pour prendre toute la taille du conteneur */
+    max-width: 200px; /* Limite la largeur maximale */
+    height: auto; /* Assure que la hauteur s’adapte à la largeur */
+    object-fit: contain; /* Évite la déformation de l’image */
+}
+
+/* Icônes Authentification & Panier */
+.auth-panier {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.auth-panier a img {
+    width: 30px;
+}
+
+/* Barre de recherche */
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.search-bar form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-bar input {
+    padding: 10px;
+    width: 180px;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 2px solid #4a4a4a;
+    background: transparent;
+    outline: none;
+}
+
+.search-bar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.search-bar button img {
+    width: 20px;
+}
+
+/* Placement correct des icônes et de la barre de recherche */
+.icons-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+/* Conteneur des produits */
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Carte produit */
+.product {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+}
+
+/* Images */
+.product img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Prix */
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #d35400;
+}
+
+/* Bouton d'ajout */
+.add-to-cart {
+    background: #9b6a30;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.add-to-cart:hover {
+    background: #c4a77d;
+    transform: scale(1.05);
+}

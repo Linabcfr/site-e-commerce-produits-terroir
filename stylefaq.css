@@ -1,0 +1,18 @@
+/* === Styles FAQ === */
+.faq-section {
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #f7e2c2, #d4a373);
+}
+
+.faq-item {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container { grid-template-columns: 1fr; }
+}

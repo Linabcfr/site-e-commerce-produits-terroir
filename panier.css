@@ -1,0 +1,85 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #4a4a4a;
+    text-align: center;
+}
+
+header {
+    background: #c4a77d;
+    padding: 15px;
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+}
+
+.panier-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.panier-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.panier-table th, .panier-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.panier-table th {
+    background: #c4a77d;
+    color: white;
+}
+
+.panier-table td {
+    text-align: center;
+}
+
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-retour, .btn-paiement, .btn-vider, .btn-supprimer {
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-retour {
+    background: #4a4a4a;
+    color: white;
+}
+
+.btn-paiement {
+    background: #c4a77d;
+    color: white;
+}
+
+.btn-vider {
+    background: #ff6961;
+    color: white;
+}
+
+.btn-supprimer {
+    background: #ff4444;
+    color: white;
+}
+
